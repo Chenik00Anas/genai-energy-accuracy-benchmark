@@ -1,0 +1,38 @@
+# Virtual environment
+venv_lmeval/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Run outputs (too large)
+runs/
+
+# Logs
+*.log
+*.out
+
+# Backups
+backups/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# HuggingFace cache
+.cache/
+
+# Temp
+*.backup
+*.old
+*.broken*
+results/benchmark_results.db*
+results/smoke_*/
